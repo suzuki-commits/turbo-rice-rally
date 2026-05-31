@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ターボおにぎりラリー</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="stage" aria-label="ターボおにぎりラリー">
+      <header class="brand">
+        <p>ORIGINAL KART CHAOS</p>
+        <h1>ターボおにぎり<br>ラリー</h1>
+        <span>ドリフトで火花をためて、3周先にゴールへ。</span>
+      </header>
+
+      <div class="game-frame">
+        <canvas id="game" width="960" height="540" aria-label="カートレースゲーム"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="start-card">
+            <p class="tag">GRAND MISO CUP</p>
+            <h2>味噌ベイ・サーキット</h2>
+            <p>矢印キー / WASDで走行。Spaceでドリフト、Eでアイテム。3周で勝負。</p>
+            <button id="startButton" type="button">レース開始</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info" aria-label="操作ガイド">
+      <article>
+        <strong>走る</strong>
+        <span>↑ / W: アクセル、↓ / S: ブレーキ、← → / A D: ハンドル</span>
+      </article>
+      <article>
+        <strong>攻める</strong>
+        <span>Space長押しでドリフト。火花MAXで離すとミニターボ。</span>
+      </article>
+      <article>
+        <strong>遊ぶ</strong>
+        <span>おにぎりを拾うとアイテム補充。Eで使って一気に逆転。</span>
+      </article>
+    </section>
+
+    <div class="touch-controls" aria-label="タッチ操作">
+      <button data-hold="left" type="button" aria-label="左">←</button>
+      <button data-hold="right" type="button" aria-label="右">→</button>
+      <button data-hold="gas" type="button" aria-label="アクセル">GO</button>
+      <button data-hold="drift" type="button" aria-label="ドリフト">DR</button>
+      <button data-tap="item" type="button" aria-label="アイテム">E</button>
+    </div>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+</html>
